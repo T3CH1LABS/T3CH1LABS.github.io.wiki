@@ -4,15 +4,15 @@ Welcome to the T3CH1LABS.github.io wiki!
 
 **# Find Printers with NMAP **
 
-nmap -O 172.16.127.0/24 -oG - | grep printer >> 127NetPrinter.csv 
+nmap -O 192.168.1.0/24 -oG - | grep printer >> 192NetPrinter.csv 
 
 **# Find LIVE Hosts **
 
-nmap -sP -oA Branches/230Network 172.16.230.0/24 
+nmap -sP -oA Branches/192Network 192.168.1.0/24 
 
 **# Find all hosts in the network **
 
-nmap -n -sn 172.16.124.0/24 -oA ping-sweep -v10 --stats-every 15s 
+nmap -n -sn 192.168.1.0/24 -oA ping-sweep -v10 --stats-every 15s 
 
 **# Extract live hosts **
 
